@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Salud y Bienestar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>Salud y Bienestar</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#tips">Tips</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<!-- INICIO / BANNER -->
+<section id="inicio" class="banner">
+    <h2>Mejora tu calidad de vida con hábitos saludables</h2>
+    <button id="btnTip">Ver Tip del día</button>
+</section>
+
+<!-- TIPS (REACT) -->
+<section id="tips">
+    <h2>Tips de Salud</h2>
+    <div id="react-tips"></div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2>Contacto</h2>
+    <form id="contactForm">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo" required>
+        <textarea placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Proyecto Salud</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal">&times;</span>
+        <p id="modalText"></p>
+    </div>
+</div>
+
+<!-- JS NORMAL -->
+<script src="script.js"></script>
+
+<!-- REACT CDN -->
+<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+<!-- REACT APP -->
+<script type="text/babel" src="reactTips.js"></script>
+
+</body>
+</html>
